@@ -4838,3 +4838,9 @@
    C) $11,025
    D) $11,500
    E) $12,000
+35. A triangle has sides of lengths 7, 24, and 25. What is the area of the triangle?
+   A) 60
+   B) 70
+   C) 80
+   D) 84
+   E) 90
